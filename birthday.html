@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 💖</title>
+
+<!-- Aesthetic Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: radial-gradient(circle at top, #ff4fa3, #7a003c);
+        overflow-x: hidden;
+        text-align: center;
+        color: #fff;
+    }
+
+    h1 {
+        font-family: 'Pacifico', cursive;
+        font-size: 3.2em;
+        margin-top: 40px;
+        color: #ffd6ea;
+        text-shadow: 0 0 10px rgba(255,182,218,0.8);
+    }
+
+    h2 {
+        font-family: 'Pacifico', cursive;
+        color: #ffe3f1;
+    }
+
+    .cake {
+        font-size: 120px;
+        margin: 10px 0;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    .card {
+        background: rgba(255,255,255,0.15);
+        border-radius: 25px;
+        padding: 30px;
+        margin: 30px auto;
+        width: 80%;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 30px rgba(255,105,180,0.4);
+    }
+
+    p {
+        font-size: 1.4em;
+        line-height: 1.8;
+        color: #fff0f7;
+    }
+
+    /* Falling items */
+    .fall {
+        position: fixed;
+        top: -50px;
+        font-size: 28px;
+        animation: fall linear infinite;
+        z-index: 999;
+        pointer-events: none;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(110vh) rotate(360deg);
+        }
+    }
+
+    .photos {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .photos img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 20px;
+        border: 4px solid #ffb6d9;
+        box-shadow: 0 0 20px rgba(255,182,218,0.7);
+    }
+</style>
+</head>
+
+<body>
+
+<!-- ✏️ EDIT NAME HERE -->
+<h2>✨ Happy Birthday,MAISHA✨</h2>
+
+<!-- 🎂 Birthday Cake -->
+<div class="cake">🎂</div>
+
+<!-- ✏️ EDIT MESSAGE HERE -->
+<div class="card">
+    <p>
+        💖 Dear <b>MAISHA</b>,<br><br>
+
+        🌸✨ Happy Birthday.Sorry for wishing you late.Hope you're keeping exactly fine.May Allah bless you with a serene life.You're the best thing that has ever happened to me.couldnt wish for more.<br><br><br>I still remember the day I saw you and the day i saw you last.I really just cant figure it out How jotnoshohokare Allah banaise tmk!My heart still pounds like a rapid engine for you.Last month idk how but fortunately shahid sir er coaching chilona and dallas er shmne saw u.Man i was like awestrucked!Then shahid sir er coaching chere disi just to see that glimpse of yours.Friday Sat er jnno pura week wait krtm man.My eyes are blessed to catch ur glimpse.And yeah thats all the recent storied.nothing happened :(.I still would give up all to have that second chance.ik iam being stubborn.but in this 8months(Day 226) i think efforts just doesnt matter if ur not the person she wants indeed.Thats why I wanna apologise another time too.Lets continue our remaining 3 months and we will decide after what to do or not?(same ktha barbar ik)I am trying to change after that.Idk how much have I but i am trying.So i would just wish for ur longlife.......Thank you✨<br><br>
+
+        May your life be filled with love, happiness,
+        and endless smiles.🌸<br><Yours kindly<br>Rubaiyat<br><br>
+
+        May your days be magical, dreamy,
+        and full of love 💕✨
+    </p>
+</div>
+
+<!-- 📸 OPTIONAL PHOTOS -->
+<div class="card">
+    <h2>💫 Our Memories</h2>
+    <div class="photos">
+        <!-- ✏️ EDIT IMAGE NAMES -->
+        <img src="C:\Users\lamis\Downloads\Maisha2.jpg">
+        <img src="C:\Users\lamis\Downloads\Maisha3.jpg">
+        <img src="C:\Users\lamis\Downloads\Maisha2.jpg">
+    </div>
+</div>
+
+<!-- 💝 FINAL NOTE -->
+<div class="card">
+    <p>
+        🌹 Always glowing, always beautiful.
+        You are pure magic 💗🦋
+    </p>
+</div>
+
+<script>
+    /* ❤️🌸 Falling Hearts, Flowers & Roses */
+    const items = ["❤️","💖","💗","🌸","🌷","🌹","💮","✨"];
+
+    function createItem() {
+        const item = document.createElement("div");
+        item.className = "fall";
+        item.innerText = items[Math.floor(Math.random() * items.length)];
+        item.style.left = Math.random() * window.innerWidth + "px";
+        item.style.animationDuration = (3 + Math.random() * 6) + "s";
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(), 9000);
+    }
+
+    setInterval(createItem, 220);
+</script>
+
+</body>
+</html>
